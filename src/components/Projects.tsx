@@ -13,53 +13,14 @@ type Project = {
 
 const projects: Project[] = [
   {
-    title: 'HoneyMesh',
+    title: 'GhostCTF',
     tag: 'deception',
-    desc: 'A distributed honeypot mesh that deploys fake services across cloud regions, aggregates attacker telemetry, and visualizes TTPs on a live dashboard. Built to study real-world intrusion chains.',
+    desc: 'GhostCTF can be positioned as a next-generation cybersecurity learning and talent discovery platform where students, professionals, and organizations learn hacking through realistic challenges, compete in CTFs, and prove their practical security skills.',
     stack: ['Python', 'FastAPI', 'Elastic', 'Docker', 'AWS'],
     status: 'live',
-    repo: 'github.com/amercer/honeymesh',
+    repo: 'https://github.com/LuciferJennifer07/ghostctf.git',
   },
-  {
-    title: 'ShellGuard',
-    tag: 'defense',
-    desc: 'An eBPF-based runtime detector that flags suspicious process behaviors — injection, shell spawning, suspicious syscalls — with sub-millisecond overhead and a Slack alert pipeline.',
-    stack: ['Go', 'eBPF', 'libbpf', 'Slack API'],
-    status: 'live',
-    repo: 'github.com/amercer/shellguard',
-  },
-  {
-    title: 'Ransomware Sandbox',
-    tag: 'malware-analysis',
-    desc: 'An isolated analysis environment that safely detonates ransomware samples, extracts IOCs, maps encryption behavior, and auto-generates YARA rules from observed artifacts.',
-    stack: ['C', 'Python', 'Volatility', 'YARA', 'QEMU'],
-    status: 'research',
-    repo: 'github.com/amercer/ransom-sandbox',
-  },
-  {
-    title: 'CloudAudit Pro',
-    tag: 'cloud-security',
-    desc: 'A multi-account AWS audit tool that continuously evaluates IAM policies, S3 exposure, and control-plane posture against CIS benchmarks, producing prioritized remediation reports.',
-    stack: ['TypeScript', 'AWS SDK', 'Terraform', 'CIS'],
-    status: 'live',
-    link: 'cloudaudit.mercsec.io',
-  },
-  {
-    title: 'CTF Framework',
-    tag: 'tooling',
-    desc: 'A modular CTF challenge framework with auto-spawned Docker instances, per-team isolation, live scoreboard, and a challenge library used by my university\'s security club.',
-    stack: ['Node.js', 'Docker', 'Redis', 'WebSockets'],
-    status: 'wip',
-    repo: 'github.com/amercer/ctf-fw',
-  },
-  {
-    title: 'PhishKit Detector',
-    tag: 'threat-intel',
-    desc: 'A browser extension + backend that fingerprints known phishing kits from page DOM, blocks live campaigns, and contributes telemetry to a shared community feed.',
-    stack: ['Rust', 'WASM', 'TypeScript'],
-    status: 'live',
-    repo: 'github.com/amercer/phishkit',
-  },
+  
 ];
 
 const statusMap = {
