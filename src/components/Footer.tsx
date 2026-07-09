@@ -6,16 +6,14 @@ export default function Footer() {
       <div className="mx-auto max-w-6xl flex flex-col sm:flex-row items-center justify-between gap-6">
         <div className="flex items-center gap-2 font-mono text-sm text-gray-500">
           <Shield className="h-4 w-4 text-cyber-green/60" />
-          <span>alex.mercsec &copy; 2026</span>
+          <span>yuvraj tyagi &copy; 2026</span>
           <span className="text-cyber-green/40">·</span>
           <span>built secure by design</span>
         </div>
         <div className="flex items-center gap-5">
           {[
-            { Icon: Github, href: 'https://github.com/amercer', label: 'GitHub' },
-            { Icon: Linkedin, href: 'https://linkedin.com/in/amercer', label: 'LinkedIn' },
-            { Icon: Twitter, href: 'https://twitter.com/amercer', label: 'Twitter' },
-            { Icon: Mail, href: 'mailto:alex@mercsec.io', label: 'Email' },
+            { Icon: Github, href: 'https://github.com/LuciferJennifer07', label: 'GitHub' },
+            { Icon: Mail, href: 'mailto:yuvrajtyagi34@gmail.com', label: 'Email' },
           ].map(({ Icon, href, label }) => (
             <a
               key={label}
