@@ -17,8 +17,8 @@ export default function Hero() {
           <span>status: available for internships</span>
         </div>
         <h1 className="font-mono text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight animate-fade-up">
-          <span className="text-gray-100">Alex</span>{' '}
-          <span className="text-cyber-green text-glow">Mercer</span>
+          <span className="text-gray-100">Yuvraj</span>{' '}
+          <span className="text-cyber-green text-glow">Tyagi</span>
         </h1>
         <p className="mt-4 text-lg sm:text-xl text-gray-400 font-mono animate-fade-up" style={{ animationDelay: '0.1s' }}>
           <span className="text-cyber-blue">&gt;</span> Cybersecurity Student &amp; Security Researcher
