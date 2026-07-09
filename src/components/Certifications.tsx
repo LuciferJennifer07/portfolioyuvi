@@ -9,12 +9,8 @@ type Cert = {
 };
 
 const certs: Cert[] = [
-  { name: 'OSCP', issuer: 'OffSec', date: '2025', cred: 'OS-SEC-1024' },
-  { name: 'eJPT', issuer: 'INE', date: '2024', cred: 'INE-eJPT-5521' },
-  { name: 'CompTIA Security+', issuer: 'CompTIA', date: '2024', cred: 'SY0-701-883' },
-  { name: 'AWS Cloud Practitioner', issuer: 'Amazon', date: '2024', cred: 'AWS-CCP-7741' },
-  { name: 'Google Cybersecurity Cert', issuer: 'Google', date: '2023', cred: 'GCERT-3309' },
-  { name: 'TryHackMe Top 1%', issuer: 'TryHackMe', date: '2025', cred: 'THM-T1' },
+  { name: 'Advent of Cyber 2025', issuer: 'THM', date: '25/12/2025', cred: 'https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-HMCQT1IBLV.pdf' },
+
 ];
 
 export default function Certifications() {
