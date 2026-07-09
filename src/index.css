@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #05070a;
+  color: #d1d9e6;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #05070a;
+}
+::-webkit-scrollbar-thumb {
+  background: #1a2330;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00b374;
+}
+
+::selection {
+  background: rgba(0, 255, 157, 0.25);
+  color: #00ff9d;
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 12px rgba(0, 255, 157, 0.6);
+  }
+  .text-glow-blue {
+    text-shadow: 0 0 12px rgba(0, 212, 255, 0.6);
+  }
+  .box-glow {
+    box-shadow: 0 0 24px rgba(0, 255, 157, 0.15);
+  }
+  .box-glow-blue {
+    box-shadow: 0 0 24px rgba(0, 212, 255, 0.15);
+  }
+  .grid-bg {
+    background-image:
+      linear-gradient(rgba(0, 255, 157, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 255, 157, 0.04) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+  .radial-fade {
+    -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 40%, transparent 100%);
+    mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 40%, transparent 100%);
+  }
+  .clip-corner {
+    clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px));
+  }
+}
