@@ -9,7 +9,7 @@ export default function About() {
           <div className="md:col-span-3 space-y-4 text-gray-300 leading-relaxed animate-fade-up">
             <p>
               I'm a <span className="text-cyber-green">cybersecurity student</span> at
-              Northeastern University with a deep obsession for understanding systems at their
+              GLA University with a deep obsession for understanding systems at their
               lowest levels. What started as curiosity about how malware hides became a
               drive to defend the systems people rely on every day.
             </p>
@@ -29,12 +29,12 @@ export default function About() {
           <div className="md:col-span-2 animate-fade-up" style={{ animationDelay: '0.1s' }}>
             <div className="clip-corner bg-cyber-panel border border-cyber-border p-6 font-mono text-sm space-y-4 box-glow-blue">
               <div className="text-xs text-gray-500 uppercase tracking-widest mb-2">// profile</div>
-              <Row icon={<GraduationCap className="h-4 w-4" />} label="Education" value="B.S. Cybersecurity · 2027" />
-              <Row icon={<MapPin className="h-4 w-4" />} label="Location" value="Boston, MA" />
-              <Row icon={<Mail className="h-4 w-4" />} label="Email" value="alex@mercsec.io" />
+              <Row icon={<GraduationCap className="h-4 w-4" />} label="Education" value="B.Tech Cybersecurity · 2028" />
+              <Row icon={<MapPin className="h-4 w-4" />} label="Location" value="Agra, MA" />
+              <Row icon={<Mail className="h-4 w-4" />} label="Email" value="yuvrajtyagi34@gmai.com" />
               <Row icon={<Clock className="h-4 w-4" />} label="Status" value="Open to internships" />
               <div className="pt-3 border-t border-cyber-border flex flex-wrap gap-2">
-                {['OSCP', 'eJPT', 'THM Top 1%'].map((t) => (
+                {['OSCP', 'eJPT', 'THM Top 10%'].map((t) => (
                   <span key={t} className="text-xs px-2 py-1 bg-cyber-green/10 text-cyber-green border border-cyber-green/20">
                     {t}
                   </span>
