@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Terminal, Cpu, Wifi } from 'lucide-react';
 
 const lines = [
-  { prompt: '$', text: 'whoami', out: 'alex.mercer' },
+  { prompt: '$', text: 'whoami', out: 'Yuvraj Tyagi' },
   { prompt: '$', text: 'cat identity.json', out: '{ "role": "Security Researcher", "status": "available" }' },
   { prompt: '$', text: 'cat skills.txt', out: 'Pentesting · Reverse Eng · Network Sec · Cloud Defense' },
   { prompt: '$', text: './connect', out: 'Secure channel established. Welcome.' },
@@ -38,7 +38,7 @@ export default function TerminalHero() {
           <span className="h-3 w-3 rounded-full bg-cyber-danger/80" />
           <span className="h-3 w-3 rounded-full bg-cyber-amber/80" />
           <span className="h-3 w-3 rounded-full bg-cyber-green/80" />
-          <span className="ml-2 text-xs text-gray-500">alex@mercsec: ~/portfolio</span>
+          <span className="ml-2 text-xs text-gray-500">yuvrajtyagi: ~/portfolio</span>
           <Terminal className="ml-auto h-4 w-4 text-cyber-green/70" />
         </div>
         {/* body */}
